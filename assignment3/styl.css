@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background: black;
+  color: white;
+}
+
+.main {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px 50px;
+}
+
+/* NAVBAR */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.logo-box {
+  width: 40px;
+  height: 28px;
+  background: white;
+  clip-path: polygon(
+    0 0,
+    70% 0,
+    45% 50%,
+    100% 50%,
+    100% 100%,
+    30% 100%,
+    55% 50%,
+    0 50%
+  );
+}
+
+.nav-links {
+  display: flex;
+  gap: 60px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: 300;
+}
+
+.btn {
+  padding: 18px 30px;
+  background: #111;
+  border-radius: 18px;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+/* HERO */
+
+.hero {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 120px;
+  line-height: 120px;
+  font-weight: 600;
+  letter-spacing: -5px;
+}
+
+/* FILTERS */
+
+.filters {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.filter {
+  padding: 16px 32px;
+  background: #111;
+  border-radius: 40px;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.active {
+  background: #ff5a0f;
+}
+
+/* BLOGS */
+
+.blogs {
+  margin-top: 50px;
+  display: flex;
+  gap: 30px;
+}
+
+.card {
+  flex: 1;
+  background: #0a0a0a;
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+.card-image {
+  height: 420px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.card-image img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 30px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 10px 22px;
+  background: #341508;
+  color: #ff8a4c;
+  border-radius: 30px;
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.card h2 {
+  font-size: 30px;
+  line-height: 38px;
+  font-weight: 250;
+  margin-bottom: 20px;
+}
+
+.date {
+  color: #7c7c7c;
+  font-size: 20px;
+}

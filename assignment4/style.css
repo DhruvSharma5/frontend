@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background: black;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  padding: 40px 50px;
+  background: radial-gradient(circle at top, #111 0%, #000 60%);
+}
+
+/* HEADING */
+
+.heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.heading h1 {
+  font-size: 80px;
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+}
+
+.line {
+  width: 180px;
+  height: 2px;
+  background: #ff8800;
+  margin: 15px auto;
+  position: relative;
+}
+
+.line::after {
+  content: "✦";
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #ff8800;
+  font-size: 25px;
+  background: black;
+  padding: 0 10px;
+}
+
+/* DRINK CARDS */
+
+.cards {
+  display: flex;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  flex: 1;
+  background: #0d0d0d;
+  border-radius: 30px;
+  padding: 25px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border: 1px solid #ff8800;
+  box-shadow: 0 0 30px rgba(255, 136, 0, 0.25);
+}
+
+.tag {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 8px 18px;
+  border: 1px solid #ff8800;
+  border-radius: 30px;
+  color: #ff8800;
+  font-size: 14px;
+}
+
+.card img {
+  width: 220px;
+  height: 320px;
+  object-fit: contain;
+  margin-top: 20px;
+}
+
+.card h2 {
+  font-size: 45px;
+  margin-top: 10px;
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+}
+
+.card p {
+  color: #8d8d8d;
+  margin-top: 5px;
+  font-size: 18px;
+}
+
+.mini-line {
+  width: 70px;
+  height: 2px;
+  background: #ff8800;
+  margin: 18px auto;
+}
+
+.price {
+  color: #ff8800;
+  font-size: 38px;
+  font-weight: 600;
+}
+
+/* SPECIAL SECTION */
+
+.special {
+  margin-top: 40px;
+  background: #0a0a0a;
+  border-radius: 35px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+.special-image img {
+  width: 380px;
+}
+
+.special-content {
+  width: 50%;
+}
+
+.special-content h4 {
+  color: #ff8800;
+  letter-spacing: 6px;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.special-content h1 {
+  font-size: 70px;
+  line-height: 75px;
+  font-family: "Cormorant Garamond", serif;
+  margin-bottom: 20px;
+}
+
+.special-content p {
+  color: #8f8f8f;
+  font-size: 20px;
+  line-height: 38px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 35px;
+  border: 2px solid #ff8800;
+  border-radius: 50px;
+  color: #ff8800;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.btn:hover {
+  background: #ff8800;
+  color: black;
+}
+
+/* LEAF IMAGE */
+
+.leaf-image {
+  width: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.leaf-image img {
+  width: 100%;
+  opacity: 0.15;
+}
+
+/* FOOTER */
+
+footer {
+  margin-top: 35px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255, 136, 0, 0.3);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  color: #9c9c9c;
+  font-size: 18px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 40px;
+}
+
+.socials {
+  display: flex;
+  gap: 15px;
+}
+
+.icon {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #ff8800;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ff8800;
+  font-size: 18px;
+}
+#hii {
+  padding-top: 9px;
+}
